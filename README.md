@@ -1,3 +1,2 @@
-
-<img width="1440" height="900" alt="Screenshot 2026-02-04 at 12 28 54 PM" src="https://github.com/user-attachments/assets/9307e700-ba8a-48e5-9539-f1bcf6468503" />
-<img width="1440" height="900" alt="Screenshot 2026-02-04 at 12 30 02 PM" src="https://github.com/user-attachments/assets/3b96d022-d57f-4dec-82fd-bae88e720847" />
+<img width="1440" height="900" alt="Screenshot 2026-02-04 at 12 32 30 PM" src="https://github.com/user-attachments/assets/c40a7bc8-6834-4c3a-8239-2c064aa17c41" />
+<img width="1440" height="900" alt="Screenshot 2026-02-04 at 12 32 34 PM" src="https://github.com/user-attachments/assets/dbf5a8ea-46c1-43e5-8d9a-d0a2dba80548" />
